@@ -43,7 +43,7 @@ The final clustering is performed using **K-Means**:
 The pipeline successfully segmented the player base into 6 distinct groups. According to the evaluation metric for this task (B-Cubed F1 score), this approach provides a robust baseline for multi-positional clustering.
 
 * **Number of Clusters**: 6
-* **Target Metric (F1 Score)**: ~0.534
+* **Target Metric (F1 Score)**: 0.62834
 
 ## Usage
 1. **Data**: Ensure `train.csv` is placed in the input directory.
